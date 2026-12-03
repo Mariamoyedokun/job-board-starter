@@ -24,3 +24,11 @@ npm test       # runs the tests in test/
 
 See the work sample brief on insiderOne: add saved jobs (save, list, remove),
 with tests, and add a short section to this README about what you built.
+
+
+## saved.js
+
+1. It stores only ids, not copies of jobs, so edits to jobs.json show up automatically.
+2. The queue stops two simultaneous requests from overwriting each other.
+3. The temp-file-then-rename write means a crash can't leave a half-written file.
+4. The path is a parameter, so tests can use a temp file and never touch real data.
